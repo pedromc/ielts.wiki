@@ -1,0 +1,1 @@
+Others in the area are compelled to follow suit 
